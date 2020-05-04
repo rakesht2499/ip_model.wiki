@@ -1,5 +1,3 @@
-# Ip-Model
-
 ### About
 Ip-model is a light-weight Data structure to perform operations on IP's efficiently.
 We can add & remove Ip's, especially check the presence in O(1) time.
