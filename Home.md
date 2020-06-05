@@ -6,4 +6,4 @@ Welcome to the ip_model wiki!
 
 - Refer [here](https://github.com/rakesht2499/ip_model/wiki/Method2-(Current-Implementation)-Tree-Transitions) for Visual Representation of transitions in IP converted to a number
 
-Future optimizations might also include the addition of Bloom filters
+Future optimizations might also include Bloom filters
